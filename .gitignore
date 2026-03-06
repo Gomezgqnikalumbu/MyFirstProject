@@ -1,11 +1,2 @@
-# Node modules
-node_modules/
-
-# Environment files
-.env
-
-# Log files
-*.log
-
-# Distribution folders
-dist/
+BSC-INF-06-23.txt
+MyFirstProject/
